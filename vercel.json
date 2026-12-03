@@ -5,7 +5,40 @@
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/download/website-tour",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Natalie-Babic-Website-Tour.mp4\""
+        }
+      ]
+    },
+    {
+      "source": "/download/search-and-booking",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Natalie-Babic-Search-and-Booking.mp4\""
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/download/website-tour",
+      "destination": "/Natalie-Babic-Website-Tour.mp4"
+    },
+    {
+      "source": "/download/search-and-booking",
+      "destination": "/Natalie-Babic-Search-and-Booking.mp4"
     }
   ]
 }
