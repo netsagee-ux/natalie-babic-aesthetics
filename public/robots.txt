@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://natalie-babic-aesthetics.vercel.app/sitemap.xml
